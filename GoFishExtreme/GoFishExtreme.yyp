@@ -23,8 +23,8 @@
   "name":"GoFishExtreme",
   "resources":[
     {"id":{"name":"ObjCard","path":"objects/ObjCard/ObjCard.yy",},},
+    {"id":{"name":"ObjInit","path":"objects/ObjInit/ObjInit.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"id":{"name":"ScrInit","path":"scripts/ScrInit/ScrInit.yy",},},
     {"id":{"name":"placeholdeilrker","path":"sprites/placeholdeilrker/placeholdeilrker.yy",},},
   ],
   "resourceType":"GMProject",

@@ -5,10 +5,12 @@ if cardId == -1
 }
 else
 {
-	var radius = 100
-	var angle = 10*((cardId-(ds_list_size(global.currentDeck)/2-0.5))*2/ds_list_size(global.currentDeck))
-	var targetX = radius*dcos(angle)+display_get_width()*0.5
-	var targetY = radius*dsin(angle)+display_get_gui_height()*0.8+radius
+	var radius = window_get_width
+	var angle = 45*((cardId-(ds_list_size(global.currentDeck)/2-0.5))*2/max(10,ds_list_size(global.currentDeck)))-90
+	var targetX = radius*dcos(angle)+window_get_width()*0.5
+	var targetY = (radius*dsin(angle)+radius)/2+window_get_height()*0.5
 	x += (targetX - x) * 0.9
 	y += (targetY - y) * 0.9
+	show_debug_message(angle)
+	image_angle = (-angle+90)/2+270
 }
