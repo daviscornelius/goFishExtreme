@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"placeholdeilrker",
-    "path":"sprites/placeholdeilrker/placeholdeilrker.yy",
+    "name":"SprCards",
+    "path":"sprites/SprCards/SprCards.yy",
   },
   "spriteMaskId":null,
   "visible":true,

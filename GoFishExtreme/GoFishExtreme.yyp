@@ -18,14 +18,16 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"GoFishExtreme",
   "resources":[
     {"id":{"name":"ObjCard","path":"objects/ObjCard/ObjCard.yy",},},
+    {"id":{"name":"ObjDrawCards","path":"objects/ObjDrawCards/ObjDrawCards.yy",},},
     {"id":{"name":"ObjInit","path":"objects/ObjInit/ObjInit.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"id":{"name":"placeholdeilrker","path":"sprites/placeholdeilrker/placeholdeilrker.yy",},},
+    {"id":{"name":"SprBack","path":"sprites/SprBack/SprBack.yy",},},
+    {"id":{"name":"SprCards","path":"sprites/SprCards/SprCards.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

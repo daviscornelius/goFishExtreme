@@ -14,10 +14,20 @@ for (var i = 0; i < filter; i++)
 ds_list_destroy(list)
 if target != noone
 {
-	var targetId = ds_list_find_index(global.currentDeck, target.id)
-	if instance_exists(global.currentDeck[| targetId])
+	if target.object_index == ObjCard
 	{
-		instance_destroy(global.currentDeck[| targetId])
+		var targetId = ds_list_find_index(global.currentDeck, target.id)
+		if instance_exists(global.currentDeck[| targetId])
+		{
+			instance_destroy(global.currentDeck[| targetId])
+		}
+		ds_list_delete(global.currentDeck, targetId)
 	}
-	ds_list_delete(global.currentDeck, targetId)
+	else if target.object_index == ObjDrawCards
+	{
+		var card = instance_create_layer(target.x, target.y, "Instances", ObjCard)
+		ds_list_add(global.currentDeck, card)
+		instance_destroy(target)
+		show_debug_message("WHY THE FUCK IS THIS NOT WORKING")
+	}
 }
