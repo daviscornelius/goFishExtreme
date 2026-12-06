@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ScrInit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ScrInit",
+  "parent":{
+    "name":"GoFishExtreme",
+    "path":"GoFishExtreme.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
