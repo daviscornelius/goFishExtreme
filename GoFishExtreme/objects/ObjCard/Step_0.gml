@@ -7,7 +7,7 @@ else
 {
 	var radius = window_get_width
 	var angle = 45*((cardId-(ds_list_size(global.currentDeck)/2-0.5))*2/max(10,ds_list_size(global.currentDeck)))-90
-	if position_meeting(mouse_x + offset*dcos(angle), mouse_y + offset*dsin(angle), id) && 0 == 1
+	if position_meeting(mouse_x + offset*dcos(angle), mouse_y + offset*dsin(angle), id)
 	{
 		offset = 25
 	}
@@ -19,6 +19,5 @@ else
 	var targetY = (radius*dsin(angle)+radius)/2 + 540*0.8
 	x += (targetX - x) * 0.9 + offset*dcos(angle)
 	y += (targetY - y) * 0.9 + offset*dsin(angle)
-	show_debug_message(angle)
 	image_angle = (-angle+90)/2+270
 }
