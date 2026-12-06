@@ -11,6 +11,5 @@ else
 	var targetY = (radius*dsin(angle)+radius)/2 + 540*0.8
 	x += (targetX - x) * 0.9 + offset*dcos(angle)
 	y += (targetY - y) * 0.9 + offset*dsin(angle)
-	show_debug_message(angle)
 	image_angle = (-angle+90)/2+270
 }
