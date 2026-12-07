@@ -1,3 +1,4 @@
-x = (960 / 2) + irandom(400) - 200
-y = (540 / 2) + irandom(200) - 100
-image_angle = random(360)
+x = 200
+y = 350 + cardId*2
+image_angle = 0
+show_debug_message(string(cardType))

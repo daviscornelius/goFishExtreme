@@ -1,2 +1,2 @@
 offset = 0
-image_index = irandom(1);
+image_index = cardType

@@ -17,6 +17,10 @@ if target != noone
 	if target.object_index == ObjCard
 	{
 		var targetId = ds_list_find_index(global.currentDeck, target.id)
+		if target.cardType == 4
+		{
+			show_debug_message(string(2 / piop))
+		}
 		if instance_exists(global.currentDeck[| targetId])
 		{
 			instance_destroy(global.currentDeck[| targetId])
@@ -25,9 +29,8 @@ if target != noone
 	}
 	else if target.object_index == ObjDrawCards
 	{
-		var card = instance_create_layer(target.x, target.y, "Instances", ObjCard)
+		var card = instance_create_layer(target.x, target.y, "Instances", ObjCard, {cardType: target.cardType})
 		ds_list_add(global.currentDeck, card)
 		instance_destroy(target)
-		show_debug_message("WHY THE FUCK IS THIS NOT WORKING")
 	}
 }
