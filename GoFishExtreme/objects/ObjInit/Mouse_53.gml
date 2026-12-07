@@ -17,12 +17,10 @@ if target != noone
 	if target.object_index == ObjCard
 	{
 		var targetId = ds_list_find_index(global.currentDeck, target.id)
-		if target.cardType == 4
-		{
-			show_debug_message(string(2 / piop))
-		}
 		if instance_exists(global.currentDeck[| targetId])
 		{
+			array_push(global.deck, target.cardType)
+			instance_create_layer(target.x, target.y, "Discards", ObjDiscards, {cardType: target.cardType, cardId: array_length(global.deck)})
 			instance_destroy(global.currentDeck[| targetId])
 		}
 		ds_list_delete(global.currentDeck, targetId)
