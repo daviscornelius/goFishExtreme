@@ -25,10 +25,23 @@ if target != noone
 		}
 		ds_list_delete(global.currentDeck, targetId)
 	}
-	else if target.object_index == ObjDrawCards
+	else if target.object_index == ObjOppCard
 	{
-		var card = instance_create_layer(target.x, target.y, "Instances", ObjCard, {cardType: target.cardType})
-		ds_list_add(global.currentDeck, card)
-		instance_destroy(target)
+		with (target)
+		{
+			if flipped
+			{
+				flipped = false	
+				sprite_index = SprBack
+				image_index = 0
+			}
+			else
+			{
+				flipped = true
+				sprite_index = SprCards
+				image_index = cardType
+				
+			}
+		}
 	}
 }

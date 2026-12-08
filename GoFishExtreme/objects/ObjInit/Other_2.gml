@@ -13,20 +13,13 @@ show_debug_message(string(global.deck))
 global.deck = array_shuffle(global.deck)
 show_debug_message(string(global.deck))
 
-repeat (7)
-{
-	var card = instance_create_layer(0, 0, "Instances", ObjOppCard, {cardType: global.deck[0], cardId: array_length(global.deck)})
-	ds_list_add(global.oppDeck, card)	
-	array_delete(global.deck, 0, 1)
-}
-
-for (var i = 0; i < 13; i++)
+for (var i = 0; i < 20; i++)
 {
 	instance_create_layer(0, 0, "DrawCards", ObjDrawCards, {cardId: i, cardType: global.deck[0]})
 	array_delete(global.deck, 0, 1)
 }
 
-window_enable_borderless_fullscreen(true);
+window_enable_borderless_fullscreen(true)
 
-display_reset(0, true);
+display_reset(0, true)
 
