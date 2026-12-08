@@ -10,7 +10,8 @@ show_debug_message(string(global.deck))
 global.deck = array_shuffle(global.deck)
 show_debug_message(string(global.deck))
 
-for (var i = 0; i < 20; i++)
+
+for (var i = 0; i < 13; i++)
 {
 	instance_create_layer(0, 0, "DrawCards", ObjDrawCards, {cardId: i, cardType: global.deck[0]})
 	array_delete(global.deck, 0, 1)
