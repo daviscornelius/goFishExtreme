@@ -13,12 +13,3 @@ else
 	y += (targetY - y) * 0.9 
 	image_angle = (-angle+90)/2+270
 }
-
-
-repeat (7)
-{
-	var card = instance_create_layer(0, 0, "Instances", ObjOppCard, {cardType: global.deck[0], cardId: array_length(global.deck)})
-	ds_list_add(global.oppDeck, card)	
-	array_delete(global.deck, 0, 1)
-}
-global.oppDeck = ds_list_create()
