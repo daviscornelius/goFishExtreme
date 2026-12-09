@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ScrDiscardToDeck",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ScrDiscardToDeck",
+  "parent":{
+    "name":"GoFishExtreme",
+    "path":"GoFishExtreme.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

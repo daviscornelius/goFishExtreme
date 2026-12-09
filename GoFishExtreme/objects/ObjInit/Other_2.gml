@@ -3,6 +3,7 @@ randomise()
 global.currentDeck = ds_list_create()
 global.deck = array_create(0)
 global.oppDeck = ds_list_create()
+global.discard = array_create(0)
 
 
 for (var i = 0; i < 5; i++)

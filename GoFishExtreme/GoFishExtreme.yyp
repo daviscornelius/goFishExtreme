@@ -28,6 +28,7 @@
     {"id":{"name":"ObjInit","path":"objects/ObjInit/ObjInit.yy",},},
     {"id":{"name":"ObjOppCard","path":"objects/ObjOppCard/ObjOppCard.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"ScrDiscardToDeck","path":"scripts/ScrDiscardToDeck/ScrDiscardToDeck.yy",},},
     {"id":{"name":"SprBack","path":"sprites/SprBack/SprBack.yy",},},
     {"id":{"name":"SprBg","path":"sprites/SprBg/SprBg.yy",},},
     {"id":{"name":"SprCards","path":"sprites/SprCards/SprCards.yy",},},

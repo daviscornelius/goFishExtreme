@@ -19,8 +19,9 @@ if target != noone
 		var targetId = ds_list_find_index(global.currentDeck, target.id)
 		if instance_exists(global.currentDeck[| targetId])
 		{
-			array_push(global.deck, target.cardType)
-			instance_create_layer(target.x, target.y, "Discards", ObjDiscards, {cardType: target.cardType, cardId: array_length(global.deck)})
+			//array_push(global.deck, target.cardType)
+			var currentInstance = instance_create_layer(target.x, target.y, "Discards", ObjDiscards, {cardType: target.cardType, cardId: array_length(global.discard)})
+			array_push(global.discard, currentInstance)
 			instance_destroy(global.currentDeck[| targetId])
 		}
 		ds_list_delete(global.currentDeck, targetId)
