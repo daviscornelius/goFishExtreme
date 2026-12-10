@@ -23,6 +23,7 @@
   },
   "name":"GoFishExtreme",
   "resources":[
+    {"id":{"name":"ObjButtons","path":"objects/ObjButtons/ObjButtons.yy",},},
     {"id":{"name":"ObjCard","path":"objects/ObjCard/ObjCard.yy",},},
     {"id":{"name":"ObjDiscards","path":"objects/ObjDiscards/ObjDiscards.yy",},},
     {"id":{"name":"ObjDrawCards","path":"objects/ObjDrawCards/ObjDrawCards.yy",},},
@@ -31,6 +32,7 @@
     {"id":{"name":"ObjOppCard","path":"objects/ObjOppCard/ObjOppCard.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"ScrDiscardToDeck","path":"scripts/ScrDiscardToDeck/ScrDiscardToDeck.yy",},},
+    {"id":{"name":"Buttons","path":"sprites/Buttons/Buttons.yy",},},
     {"id":{"name":"SprBack","path":"sprites/SprBack/SprBack.yy",},},
     {"id":{"name":"SprBg","path":"sprites/SprBg/SprBg.yy",},},
     {"id":{"name":"SprCards","path":"sprites/SprCards/SprCards.yy",},},
