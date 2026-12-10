@@ -16,8 +16,7 @@ show_debug_message(string(global.deck))
 
 for (var i = 0; i < 20; i++)
 {
-	instance_create_layer(0, 0, "DrawCards", ObjDrawCards, {cardId: i, cardType: global.deck[0]})
-	array_delete(global.deck, 0, 1)
+	global.deck[i] = instance_create_layer(0, 0, "DrawCards", ObjDrawCards, {cardId: i, cardType: global.deck[i]})
 }
 
 window_enable_borderless_fullscreen(true)
