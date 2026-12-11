@@ -22,4 +22,5 @@ if target != noone
 	var card = instance_create_layer(target.x, target.y, "Instances", ObjOppCard, {cardType: target.cardType})
 	ds_list_add(global.oppDeck, card)
 	instance_destroy(target)
+	array_delete(global.deck, array_get_index(global.deck, target), 1)
 }

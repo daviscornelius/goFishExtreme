@@ -2,10 +2,12 @@ function ScrDiscardToDeck(){
 	for (var i = 0; i < array_length(global.discard); i++)
 	{
 		var currentInstance = global.discard[i]
-		currentInstance.targetX = 200
-		currentInstance.targetY = 350
-		array_push(global.deck, currentInstance)
 		currentInstance.cardId = array_length(global.deck)
+		array_push(global.deck, currentInstance)
+		currentInstance.targetX = 200
+		currentInstance.targetY = 350 + currentInstance.cardId * 2
+		currentInstance.depth = -currentInstance.cardId
+		show_debug_message(currentInstance.targetY)
 	}
 	array_foreach(global.deck, function(v, i)
 	{
