@@ -17,14 +17,21 @@ if target != noone
 	if target.object_index == ObjCard
 	{
 		var targetId = ds_list_find_index(global.currentDeck, target.id)
-		if instance_exists(global.currentDeck[| targetId])
+		if instance_exists(global.currentDeck[| targetId]) && target == global.selectedCard
 		{
 			//array_push(global.deck, target.cardType)
 			var currentInstance = instance_create_layer(target.x, target.y, "Discards", ObjDiscards, {cardType: target.cardType, cardId: array_length(global.discard)})
 			array_push(global.discard, currentInstance)
 			instance_destroy(global.currentDeck[| targetId])
+			global.selectedCard = noone
+			ds_list_delete(global.currentDeck, targetId)
 		}
-		ds_list_delete(global.currentDeck, targetId)
+		else
+		{
+			global.selectedCard = target.id
+		}
+		show_debug_message(string(global.selectedCard))
+		
 	}
 	else if target.object_index == ObjOppCard
 	{
