@@ -33,23 +33,29 @@ if target != noone
 		show_debug_message(string(global.selectedCard))
 		
 	}
-	else if target.object_index == ObjOppCard
-	{
-		with (target)
+	else 
+	{	
+		global.selectedCard = noone
+		
+		if target.object_index == ObjOppCard
 		{
-			if flipped
+			with (target)
 			{
-				flipped = false	
-				sprite_index = SprBack
-				image_index = 0
-			}
-			else
-			{
-				flipped = true
-				sprite_index = SprCards
-				image_index = cardType
+				if flipped
+				{
+					flipped = false	
+					sprite_index = SprBack
+					image_index = 0
+				}
+				else
+				{
+					flipped = true
+					sprite_index = SprCards
+					image_index = cardType
 				
+				}
 			}
 		}
 	}
 }
+else {global.selectedCard = noone}
