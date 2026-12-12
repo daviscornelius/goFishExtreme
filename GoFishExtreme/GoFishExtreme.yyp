@@ -34,6 +34,8 @@
     {"id":{"name":"ObjOppCard","path":"objects/ObjOppCard/ObjOppCard.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"ScrDiscardToDeck","path":"scripts/ScrDiscardToDeck/ScrDiscardToDeck.yy",},},
+    {"id":{"name":"ScrDrawOpp","path":"scripts/ScrDrawOpp/ScrDrawOpp.yy",},},
+    {"id":{"name":"ScrDrawPlayer","path":"scripts/ScrDrawPlayer/ScrDrawPlayer.yy",},},
     {"id":{"name":"ScrFindCard","path":"scripts/ScrFindCard/ScrFindCard.yy",},},
     {"id":{"name":"Buttons","path":"sprites/Buttons/Buttons.yy",},},
     {"id":{"name":"SprBack","path":"sprites/SprBack/SprBack.yy",},},

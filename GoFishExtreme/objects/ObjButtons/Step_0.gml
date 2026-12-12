@@ -1,4 +1,4 @@
-if global.selectedCard == noone
+if global.selectedCard == noone || !global.yourTurn
 {
 	vis = false
 	x = -999

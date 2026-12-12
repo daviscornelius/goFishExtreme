@@ -27,7 +27,7 @@ if target != noone
 		}
 		
 	}
-	else if target.object_index == ObjCardTexts
+	else if target.object_index == ObjButtons
 	{
 		var buttonPressed = target.buttonId
 		if buttonPressed == 2
@@ -44,7 +44,12 @@ if target != noone
 		}
 		else if buttonPressed == 0
 		{
-			ScrFindCard(global.selectedCard.cardType)
+			if !ScrFindCard(global.selectedCard.cardType, ObjCard, ObjOppCard, global.currentDeck, global.oppDeck)
+			{	
+				ScrDrawPlayer()
+				if ds_list_find_value(global.currentDeck, ds_list_size(global.currentDeck) - 1).cardType == global.selectedCard.cardType {global.yourTurn = true}
+				else {global.yourTurn = false}
+			}
 		}
 		global.selectedCard = noone
 	}

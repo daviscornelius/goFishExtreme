@@ -1,9 +1,9 @@
-function ScrFindCard(targetType){
+function ScrFindCard(targetType, user, taken, uList, tList){
 	var list = ds_list_create()
-	var filter = instance_number(ObjOppCard)
-	for (var i = 0; i < instance_number(ObjOppCard); i++)
+	var filter = instance_number(taken)
+	for (var i = 0; i < instance_number(taken); i++)
 	{
-		ds_list_add(list, instance_find(ObjOppCard, i))
+		ds_list_add(list, instance_find(taken, i))
 	}
 	var target = ds_list_create()
 	for (var i = 0; i < filter; i++)
@@ -21,11 +21,16 @@ function ScrFindCard(targetType){
 		{
 			with (ds_list_find_value(target, i))
 			{
-				var card = instance_create_layer(x, y, "Instances", ObjCard, {cardType: cardType})
-				ds_list_add(global.currentDeck, card)
-				ds_list_delete(global.oppDeck, ds_list_find_index(global.oppDeck, self.id))
+				var card = instance_create_layer(x, y, "Instances", user, {cardType: cardType})
+				ds_list_add(uList, card)
+				ds_list_delete(tList, ds_list_find_index(tList, self.id))
 				instance_destroy()	
 			}
 		}
+		return true
+	}
+	else
+	{
+		return false	
 	}
 }

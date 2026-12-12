@@ -4,3 +4,5 @@ x = targX
 y = targY
 time = 0
 
+active = false
+
