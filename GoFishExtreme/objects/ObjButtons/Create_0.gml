@@ -3,3 +3,5 @@ alarm[0] = 5
 // we gotta do this with an alarm cause creation code runs after create even :)
 buttonId = 0
 depth = -999
+
+vis = false //if the button is on screen

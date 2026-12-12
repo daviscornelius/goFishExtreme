@@ -19,19 +19,34 @@ if target != noone
 		var targetId = ds_list_find_index(global.currentDeck, target.id)
 		if instance_exists(global.currentDeck[| targetId]) && target == global.selectedCard
 		{
-			//array_push(global.deck, target.cardType)
-			var currentInstance = instance_create_layer(target.x, target.y, "Discards", ObjDiscards, {cardType: target.cardType, cardId: array_length(global.discard)})
-			array_push(global.discard, currentInstance)
-			instance_destroy(global.currentDeck[| targetId])
 			global.selectedCard = noone
-			ds_list_delete(global.currentDeck, targetId)
 		}
 		else
 		{
 			global.selectedCard = target.id
 		}
-		show_debug_message(string(global.selectedCard))
 		
+	}
+	else if target.object_index == ObjButtons
+	{
+		var buttonPressed = target.buttonId
+		if buttonPressed == 2
+		{
+			var targetId = ds_list_find_index(global.currentDeck, global.selectedCard.id)
+			if instance_exists(global.currentDeck[| targetId])
+			{
+				var currentInstance = instance_create_layer(global.selectedCard.x, global.selectedCard.y, "Discards", ObjDiscards, {cardType: global.selectedCard.cardType, cardId: array_length(global.discard)})
+				array_push(global.discard, currentInstance)
+				instance_destroy(global.currentDeck[| targetId])
+				global.selectedCard = noone
+				ds_list_delete(global.currentDeck, targetId)
+			}
+		}
+		else if buttonPressed == 0
+		{
+			ScrFindCard(global.selectedCard.cardType)
+		}
+		global.selectedCard = noone
 	}
 	else 
 	{	

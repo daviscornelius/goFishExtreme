@@ -35,4 +35,17 @@ if ds_exists(global.currentDeck, ds_type_list)
 			global.currentDeck[| targetId].offset = 25
 		}
 	}
+	
+	var numOfTypes = array_create(20, array_create(0))
+	for (var i = 0; i < ds_list_size(global.currentDeck); i++)
+	{
+		numOfTypes[ds_list_find_value(global.currentDeck, i).cardType]++
+	}
+	for (var i = 0; i < 20; i++)
+	{
+		if numOfTypes[i] >= 4
+		{
+			
+		}
+	}
 }
