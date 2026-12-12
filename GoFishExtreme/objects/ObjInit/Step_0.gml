@@ -36,16 +36,23 @@ if ds_exists(global.currentDeck, ds_type_list)
 		}
 	}
 	
-	var numOfTypes = array_create(20, array_create(0))
+	/*var numOfTypes = array_create(20, array_create(0))
 	for (var i = 0; i < ds_list_size(global.currentDeck); i++)
 	{
-		numOfTypes[ds_list_find_value(global.currentDeck, i).cardType]++
+		array_push(numOfTypes[ds_list_find_value(global.currentDeck, i).cardType], ds_list_find_value(global.currentDeck, i))
 	}
-	for (var i = 0; i < 20; i++)
+	for (var i = 0; i < 20; i++) //starting here it breaks, please help
 	{
-		if numOfTypes[i] >= 4
+		if array_length(numOfTypes[i]) >= 4
 		{
-			
+			for (var n = 0; n < 4; n++)
+			{
+				var index = numOfTypes[i][n]
+				instance_create_layer(index.x, index.y, "Discards", ObjBook, {cardType: index.cardType})
+				ds_list_delete(global.currentDeck, ds_list_find_index(global.currentDeck, index))
+				instance_destroy(index)
+			}
 		}
 	}
+	show_debug_message(string(numOfTypes)) */
 }

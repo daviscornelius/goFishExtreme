@@ -27,7 +27,7 @@ if target != noone
 		}
 		
 	}
-	else if target.object_index == ObjButtons
+	else if target.object_index == ObjCardTexts
 	{
 		var buttonPressed = target.buttonId
 		if buttonPressed == 2
